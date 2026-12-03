@@ -1,0 +1,19 @@
+# KHÔNG đưa dữ liệu thật của đơn vị lên GitHub
+# (danh mục tài sản, tên cán bộ, file sao lưu)
+*.xls
+*.xlsx
+*.csv
+*.docx
+SaoLuu_*.json
+samples/
+du-lieu/
+
+# File tạm của hệ điều hành / Excel
+~$*
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Cấu hình cá nhân của Claude Code
+.claude/settings.local.json
+.claude/launch.json
